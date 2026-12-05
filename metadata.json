@@ -1,0 +1,6 @@
+{
+  "name": "Techinn — Liquid Milk Typography",
+  "description": "Interactive liquid milk typography component for Techinn: Useful software. Built differently.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
